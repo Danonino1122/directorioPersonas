@@ -1,0 +1,25 @@
+.stats-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+
+.stats-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ecf0f1;
+  text-align: left;
+}
+
+.stats-list li:last-child {
+  border-bottom: none;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.card-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
